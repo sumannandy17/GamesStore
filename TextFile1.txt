@@ -1,0 +1,7 @@
+Project Dependencies:
+
+API
+|
+Infrastructure
+|
+Core
